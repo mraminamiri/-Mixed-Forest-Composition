@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local data (downloaded from the cited Zenodo release)
+data/
+positives.csv
+negatives.csv
+*.parquet
+
+# Model/cache artifacts
+*.pkl
+*.joblib
+*.cbm
+*.jsonl
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
